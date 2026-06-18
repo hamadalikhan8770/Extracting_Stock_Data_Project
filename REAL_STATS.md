@@ -1,12 +1,8 @@
-﻿# REAL_STATS
+# Real Stats
 
-## Repository facts
-
-- Tracked files before this audit: 0
-- Application source files: 0
-- Screenshots/images: 0
-- Tests: 0
-
-## Build and runtime status
-
-Not applicable. The repository had no tracked project files at the time of audit.
+- Languages: Python, Markdown
+- Source files: 1 Python script
+- Dependency manifest: `requirements.txt`
+- Output directory: `outputs/`
+- Build status: Not applicable
+- Runtime status: verified locally on 2026-06-18

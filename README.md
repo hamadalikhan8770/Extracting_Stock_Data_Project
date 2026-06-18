@@ -1,16 +1,41 @@
-﻿# Extracting Stock Data Project
+# Extracting Stock Data Project
 
-This public repository is currently empty aside from Git metadata. During this audit pass there was no tracked source code, notebook, dataset, or documentation to review.
+This repository was an empty public placeholder, so this pass adds a minimal verified Python starter that downloads recent Tesla stock data, saves CSV output, and prints a quick preview.
 
-## Current status
+## Status
 
-- Repository state: empty public placeholder
-- Build status: Not applicable
-- Screenshot status: No screenshots added because no project files are tracked
+- Previous status: empty placeholder
+- Current status: runnable starter verified on Windows
+- Verified on 2026-06-18: `python -m pip install -r requirements.txt`, `python main.py`
 
-## Recommended next step
+## Tech stack
 
-Add the intended project files, then document setup, runtime steps, and outputs in this README.
+- Python
+- pandas
+- yfinance
+
+## What works now
+
+- Downloads the last 30 days of Tesla stock data
+- Saves CSV outputs to `outputs/`
+- Prints a console preview and summary metrics
+- Generates a small HTML verification report
+
+## Interface preview
+
+![Extracting Stock Data Project verification report](./docs/images/verification-report.png)
+
+## Run locally
+
+```powershell
+python -m pip install -r requirements.txt
+python main.py
+```
+
+## Limitations
+
+- This is a minimal recovery starter because the original project source was not present
+- The current script verifies stock-data extraction only, not a larger dashboard or notebook workflow
 
 ## Repo docs
 

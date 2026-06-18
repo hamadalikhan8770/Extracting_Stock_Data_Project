@@ -1,15 +1,6 @@
-﻿# PROJECT_SUMMARY
+# Project Summary
 
-## Project type
-
-Empty repository placeholder.
-
-## What is verified
-
-- No tracked project files are present in the current checkout
-
-## What is incomplete or pending
-
-- Source code: Missing
-- Documentation: Missing before this audit
-- Screenshots: Not applicable until project files are added
+- Repository name: `Extracting_Stock_Data_Project`
+- Audit status: minimal runnable starter restored
+- Verified workflow: install Python dependencies, run `main.py`, save stock CSV outputs
+- Current limitation: original source restoration is still needed if this repo previously contained a broader project
